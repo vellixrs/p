@@ -3,7 +3,7 @@ import streamlit as st
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-st.title("BookNest Library Dashboard")          # add your name here
+st.title("BookNest Library Dashboard-R")          # add your name here
 
 df = pd.read_csv("loans.csv")
 
